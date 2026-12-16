@@ -1,0 +1,22 @@
+# AI Digest
+
+A growing collection of technical notes exploring artificial intelligence,
+emerging technologies and modern AI engineering practices.
+
+The objective is to understand how AI technologies work, why they exist,
+what problems they solve and where they are applied in the real world.
+
+Each article focuses on simplifying complex concepts through practical
+examples, intuitive analogies and technical explanations.
+
+## Articles
+
+| # | Topic | Category |
+|---|-------|----------|
+| 01 | [Automated Governance for AI Coding Agents](./automated-governance-for-ai-coding-agents.md) | AI-Assisted Software Engineering |
+
+## About This Collection
+
+This is a continuously evolving knowledge base. Articles are written
+in my own words, refined as my understanding develops and updated
+when new information becomes available.
