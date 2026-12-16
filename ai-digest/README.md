@@ -16,6 +16,7 @@ examples, intuitive analogies and technical explanations.
 | 01 | [Automated Governance for AI Coding Agents](./automated-governance-for-ai-coding-agents.md) | AI-Assisted Software Engineering |
 | 02 | [Why AI Agents Need Reliable Systems](./why-ai-agents-need-reliable-systems.md) | AI Agent Reliability and Resilience |
 | 03 | [Is Today's AI Superintelligent? ANI, AGI and ASI Explained](./ani-agi-asi-explained.md) | AI Fundamentals |
+| 04 | [What Is Legacy Code? How AI Helps Modernise Legacy Systems](./how-ai-modernises-legacy-systems.md) | AI-Assisted Software Engineering |
 
 ## About This Collection
 
