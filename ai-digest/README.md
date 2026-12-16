@@ -19,6 +19,7 @@ examples, intuitive analogies and technical explanations.
 | 04 | [What Is Legacy Code? How AI Helps Modernise Legacy Systems](./how-ai-modernises-legacy-systems.md) | AI-Assisted Software Engineering |
 | 05 | [Predictive vs Generative AI: How They Work and When to Use Each](./predictive-vs-generative-ai.md) | AI Fundamentals |
 | 06 | [AI's Dark Genie Problem — When Getting Exactly What You Asked For Goes Wrong](./ai-dark-genie-problem.md) | AI Alignment and Agent Safety |
+| 07 | [Can Benchmarks Predict Superintelligence?](./can-benchmarks-predict-superintelligence.md) | AI Capabilities & Scaling |
 
 ## About This Collection
 
