@@ -18,6 +18,7 @@ examples, intuitive analogies and technical explanations.
 | 03 | [Is Today's AI Superintelligent? ANI, AGI and ASI Explained](./ani-agi-asi-explained.md) | AI Fundamentals |
 | 04 | [What Is Legacy Code? How AI Helps Modernise Legacy Systems](./how-ai-modernises-legacy-systems.md) | AI-Assisted Software Engineering |
 | 05 | [Predictive vs Generative AI: How They Work and When to Use Each](./predictive-vs-generative-ai.md) | AI Fundamentals |
+| 06 | [AI's Dark Genie Problem — When Getting Exactly What You Asked For Goes Wrong](./ai-dark-genie-problem.md) | AI Alignment and Agent Safety |
 
 ## About This Collection
 
