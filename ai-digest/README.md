@@ -21,6 +21,7 @@ examples, intuitive analogies and technical explanations.
 | 06 | [AI's Dark Genie Problem — When Getting Exactly What You Asked For Goes Wrong](./ai-dark-genie-problem.md) | AI Alignment and Agent Safety |
 | 07 | [Can Benchmarks Predict Superintelligence?](./can-benchmarks-predict-superintelligence.md) | AI Capabilities & Scaling |
 | 08 | [Can AI Use Sensitive Data Safely? Five Capabilities That Matter](./how-ai-systems-protect-sensitive-data.md) | AI Security & Data Privacy |
+| 09 | [What Is Sovereign AI? Who Controls Your Data, Models and AI Agents?](./what-is-sovereign-ai.md) | AI Infrastructure & Governance |
 
 ## About This Collection
 
