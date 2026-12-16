@@ -14,6 +14,7 @@ examples, intuitive analogies and technical explanations.
 | # | Topic | Category |
 |---|-------|----------|
 | 01 | [Automated Governance for AI Coding Agents](./automated-governance-for-ai-coding-agents.md) | AI-Assisted Software Engineering |
+| 02 | [Why AI Agents Need Reliable Systems](./why-ai-agents-need-reliable-systems.md) | AI Agent Reliability and Resilience |
 
 ## About This Collection
 
